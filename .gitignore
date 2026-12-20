@@ -1,0 +1,18 @@
+# Build & release artifacts
+KeyCove.app/
+dist/
+.build/
+*.dmg
+*.zip
+*.sha256
+
+# Local vault backups & sensitive exports (never commit)
+*.keycove
+*.pdf
+*.csv
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
