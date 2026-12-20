@@ -2,6 +2,9 @@
 
 纯本地、零联网的 macOS 原生密码与虚拟钱包助记词管理器（Swift + SwiftUI + CryptoKit，零第三方依赖）。
 
+> **立即下载**：[**点击前往最新版下载页（GitHub Releases）**](https://github.com/xudayangui/KeyCove/releases/latest) · [**直接下载 v1.0.0 安装包 (.dmg)**](https://github.com/xudayangui/KeyCove/releases/download/v1.0.0/KeyCove-v1.0.0-macOS-universal.dmg)
+> 支持 Apple Silicon 与 Intel（macOS 14.0+），安装后首次打开如被系统拦截，请在终端运行 `xattr -cr /Applications/KeyCove.app`。
+
 ## 核心特性
 
 - **本地强加密存储**：`PBKDF2-HMAC-SHA256`（600,000 次迭代 + 32 字节随机盐）派生密钥，`AES-256-GCM` 认证加密（信封头部 AAD 防篡改），以 `0600` 权限保存在 `~/Library/Application Support/KeyCove/vault.keycove`。
@@ -14,7 +17,7 @@
 
 ## 下载与安装（macOS 14.0+，支持 Apple Silicon 与 Intel）
 
-1. 前往本仓库的 **Releases** 页面，下载最新的 `KeyCove-vX.Y.Z-macOS-universal.dmg`（以及可选的 `.sha256` 校验文件）。
+1. 前往 [**Releases 下载页**](https://github.com/xudayangui/KeyCove/releases/latest)，下载最新的 `KeyCove-vX.Y.Z-macOS-universal.dmg`（以及可选的 `.sha256` 校验文件）。
 2. （推荐）在终端核对完整性：
    ```bash
    shasum -a 256 -c KeyCove-v1.0.0-macOS-universal.dmg.sha256
